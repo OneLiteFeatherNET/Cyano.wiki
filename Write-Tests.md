@@ -1,11 +1,6 @@
 ## 🧪 Writing Tests
 
-Before you begin writing tests with Cyano, it is important to understand what kind of logic you are testing and whether it actually needs a full server context.
-
-## 🎯 What is Cyano for?
-
-Cyano is designed specifically for integration tests. These are tests where your code relies on a running Minestom server instance.  
-It allows you to simulate a server environment where components such as packets, ticking, inventories and more are available.
+Before you begin writing tests with Cyano, it is important to understand what kind of logic you are testing and whether it actually needs a full server context or not.
 
 ## ✅ Defining a Basic Integration Test
 
