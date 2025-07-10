@@ -5,11 +5,18 @@ It offers the same core functionality, but with major improvements focused on us
 
 ---
 
+## 🎯 What is Cyano for?
+
+Cyano is designed specifically for integration tests. These are tests where your code relies on a running Minestom server instance.  
+It allows you to simulate a server environment where components such as packets, ticking, inventories and more are available.
+
+---
+
 ## 📚 Getting Started
 
 On the left sidebar, you'll find guides on:
 
-- 📦 [How to write tests using Cyano](./Getting-Started)
+- 📦 [How to write tests using Cyano](./Write-Tests)
 - ⚠️ [Common pitfalls and best practices](./Good-to-Know)
 
 These sections will help you understand how to use the framework effectively and avoid common issues during test development.
